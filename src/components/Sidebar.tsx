@@ -88,7 +88,7 @@ export default function Sidebar() {
       <AnimatePresence>
         {isOpen && (
           <>
-            /* Menu Overlay */
+            
             <motion.div
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
@@ -166,7 +166,7 @@ function SidebarContent({
           Learning Dashboard
         </h1>
       </div>
-      
+
       <nav className="flex-1 px-4">
         <ul className="space-y-2">
           {menuItems.map((item) => {
